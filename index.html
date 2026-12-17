@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PaTVer System Demo</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f6f8fa; color: #102338; font: 16px/1.55 system-ui, sans-serif }
+    main { width: min(94%, 1280px, max(800px, calc((100vh - 176px) * 16 / 9))); margin: 0 auto; padding: clamp(16px, 3.3vh, 40px) 0 }
+    header, footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px }
+    h1 { margin: 0; font-size: clamp(1.35rem, 3vw, 2rem); letter-spacing: -.035em; line-height: 1.25; font-weight: 650 }
+    h1 span { color: #07665f }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0b111a; margin: 18px 0 14px; border-radius: 8px; box-shadow: 0 4px 20px #11243912 }
+    a { text-underline-offset: 3px; color: #075e59; font-weight: 600 }
+    a:focus-visible { outline: 3px solid #3679c4; outline-offset: 4px }
+    header a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; font-size: .9rem; background: #07665f; color: white; border-radius: 7px; text-decoration: none }
+    header a:hover { background: #064f49 }
+    footer { font-size: .9rem; color: #44596d }
+    @media (max-width: 560px) { main { width: 92% } header a { padding: 7px 10px; font-size: .82rem } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span>PaTVer</span> System Demo</h1>
+      <a href="./PaTVer-System-Demo-final.mp4" download>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+        </svg>
+        Download MP4
+      </a>
+    </header>
+    <video controls playsinline preload="metadata" aria-label="PaTVer system demonstration">
+      <source src="./PaTVer-System-Demo-final.mp4" type="video/mp4">
+      <a href="./PaTVer-System-Demo-final.mp4">Download the demonstration video</a>
+    </video>
+    <footer>
+      <span>2 min 46 sec &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; 16.83 MiB</span>
+      <a href="https://github.com/shari0125/PaTVer">View on GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
